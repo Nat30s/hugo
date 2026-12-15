@@ -5,7 +5,7 @@ pubDate: 2026-11-12
 author: Desk
 category: Transport
 tags: [bus, transport, fares]
-cover: /images/bus-fares-revised.svg
+cover: https://images.unsplash.com/photo-1572675339312-3e8b094a544d
 ---
 
 The city transport body has revised bus fares, with the new slabs applying from the first of December.
