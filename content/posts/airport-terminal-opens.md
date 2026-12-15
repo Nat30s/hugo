@@ -5,7 +5,7 @@ pubDate: 2026-11-20
 author: The Storyteller
 category: Travel
 tags: [airport, travel, news]
-cover: https://unsplash.com/photos/gray-airplane-on-parking-RSYBi_1fhfM
+cover: https://images.unsplash.com/photo-1542296332-2e4473faf563
 featured: true
 toc: true
 ---
