@@ -5,7 +5,7 @@ pubDate: 2026-09-29
 author: The Storyteller
 category: Transport
 tags: [metro, transport, news]
-cover: /images/metro-extension-final-approval.svg
+cover: https://images.unsplash.com/photo-1612899329603-a3ce066fca6f
 featured: true
 ---
 
