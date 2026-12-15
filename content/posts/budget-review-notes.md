@@ -5,7 +5,7 @@ pubDate: 2026-11-02
 author: Desk
 category: Finance
 tags: [budget, finance, explainer]
-cover: /images/budget-review-notes.svg
+cover: https://images.unsplash.com/photo-1554224155-6726b3ff858f
 featured: true
 toc: true
 ---
