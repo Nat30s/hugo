@@ -5,7 +5,7 @@ pubDate: 2026-11-20
 author: The Storyteller
 category: Travel
 tags: [airport, travel, news]
-cover: /images/airport-terminal-opens.svg
+cover: https://unsplash.com/photos/gray-airplane-on-parking-RSYBi_1fhfM
 featured: true
 toc: true
 ---
