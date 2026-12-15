@@ -9,7 +9,7 @@ tags: [water, utilities]
 
 Supply returned to all sectors by Saturday evening after a burst main caused a three-day outage.
 
-![Repair crew at the pipeline](/images/water-crew.svg "Repair crew at the pipeline")
+![Repair crew at the pipeline](https://plus.unsplash.com/premium_photo-1661884973994-d7625e52631a "Repair crew at the pipeline")
 
 ## 18 Oct 2026 · Supply restored to all sectors
 
